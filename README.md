@@ -17,5 +17,6 @@
 - [`AGENTS.md`](AGENTS.md) — 全体共通の設計ルール
 - [`Document/DESIGN_RULES.md`](Document/DESIGN_RULES.md) — 全体設計ルール
 - [`Document/001_引継ぎ資料/脚部設計の引継ぎ資料.md`](Document/001_引継ぎ資料/脚部設計の引継ぎ資料.md) — 脚部プロトタイプ（1脚分）の引継ぎ資料
+- [`Document/サブプロジェクト/README.md`](Document/サブプロジェクト/README.md) — 今後の挑戦・スピンオフ検討用のサブプロジェクト一覧
 
 学習の記録はブログ [harizaki.net](https://harizaki.net/) にも書いています。
