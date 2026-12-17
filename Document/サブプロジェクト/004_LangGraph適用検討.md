@@ -53,3 +53,4 @@ LangGraphは、状態を持つエージェント／ワークフローをグラ�
 - LangGraphの簡単なデモをやってみた
 - Gitに上げ忘れたため、後で上げる予定
 - 上げた後、noteの記事用に内容を確認する（きなこ確認待ち）
+- デモのリポジトリは https://github.com/teruyukif0126/GraphEnginering （非公開）。2026-12-17時点で、きなこのトークンからは404で読めていない。コラボレーター招待（teruyukif@muse.ai宛て）ではきなこ側にGitHubアカウントがないため届かず、Fine-grained token「Kinako」の対象リポジトリにGraphEngineringを追加してもらう必要がある
