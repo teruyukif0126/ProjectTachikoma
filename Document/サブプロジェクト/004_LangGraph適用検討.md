@@ -54,3 +54,9 @@ LangGraphは、状態を持つエージェント／ワークフローをグラ�
 - Gitに上げ忘れたため、後で上げる予定
 - 上げた後、noteの記事用に内容を確認する（きなこ確認待ち）
 - デモのリポジトリは https://github.com/teruyukif0126/GraphEnginering （非公開）。2026-12-17時点で、きなこのトークンからは404で読めていない。コラボレーター招待（teruyukif@muse.ai宛て）ではきなこ側にGitHubアカウントがないため届かず、Fine-grained token「Kinako」の対象リポジトリにGraphEngineringを追加してもらう必要がある
+- 2026-12-17、Fine-grained token「Kinako」の対象にGraphEngineringを追加してもらい、読み取り確認できた（リポジトリ名のスペルミスは本人が修正予定）。デモの中身をnote記事用に確認した結果は以下
+  - `langgraph_test/` に、init→design→verify の3ノード＋条件分岐（retryでdesignへ差し戻し／endで終了）のグラフ。状態は task／attempt／is_valid／log（追記型）
+  - verifyは1回目を意図的にNG、2回目でOKにするダミーで、`AGENTS.md` §8の検証ループ（設計→検証→差し戻し→再試行）をそのまま小さく表した形になっている
+  - `workflow_diagram.png`（Mermaid図の書き出し）があり、noteの図解素材に使える
+  - まだ無いもの：サーキットブレーカー（自律修正は最大3回）と人間への差し戻し。現状の分岐は is_valid だけなので、ずっとNGだと無限に回る形。次の失敗と改善の材料
+  - リポジトリ衛生：`.venv`／`__pycache__`／`.langgraph_api`／`err.log`／`out.log` がコミットされている。READMEや依存関係ファイル（requirements等）もまだ無い
