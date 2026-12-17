@@ -60,3 +60,4 @@ LangGraphは、状態を持つエージェント／ワークフローをグラ�
   - `workflow_diagram.png`（Mermaid図の書き出し）があり、noteの図解素材に使える
   - まだ無いもの：サーキットブレーカー（自律修正は最大3回）と人間への差し戻し。現状の分岐は is_valid だけなので、ずっとNGだと無限に回る形。次の失敗と改善の材料
   - リポジトリ衛生：`.venv`／`__pycache__`／`.langgraph_api`／`err.log`／`out.log` がコミットされている。READMEや依存関係ファイル（requirements等）もまだ無い
+- 2026-12-17、デモのリポジトリ名を GraphEnginering から GraphEngineering に修正。あわせて期限が近付いていたFine-grained token「Kinako」を更新し、安全な入力ページから再登録。GraphEngineering／ProjectTachikoma／obsidian-notes／ros2_study_ws の4リポジトリとも読み取り確認できた
